@@ -1,2 +1,6 @@
 print("Simple Calculator")
-print("Program Start")
+
+num1 = int(input("Enter first number: "))
+num2 = int(input("Enter second number: "))
+
+print("Add:", num1 + num2)
